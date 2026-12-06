@@ -6,7 +6,7 @@ from tensorflow.keras.applications import EfficientNetB0
 from tensorflow.keras.preprocessing import image
 from tensorflow.keras.applications.efficientnet import preprocess_input, decode_predictions
 
-@st.cache_resourse
+@st.cache_resource
 def load_model():
     return EfficientNetB0(weights='imagenet')
 
