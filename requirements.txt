@@ -1,2 +1,5 @@
-streamlit
-tensorflow-cpu
+streamlit>=1.30
+pandas
+numpy
+scikit-learn
+openpyxl
